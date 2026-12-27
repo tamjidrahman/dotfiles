@@ -26,7 +26,8 @@ rex.bind("ctrl+space>,", "client.tab.rename")                                -- 
 rex.bind("ctrl+space>shift+7", "client.tab.close")                           -- & kill-window
 rex.bind("ctrl+space>shift+5", "pane.split", { direction = "right" })        -- % split-window -h
 rex.bind("ctrl+space>shift+'", "pane.split", { direction = "down" })         -- " split-window -v
-rex.bind("ctrl+space>x", "session.close")                                    -- what you used x for (tmux default is kill-pane; cmd+w still closes a pane)
+rex.bind("ctrl+space>x", "client.tab.close")                                -- close the tab (tmux default is kill-pane; cmd+w still closes a pane)
+rex.bind("ctrl+space>shift+x", "session.close")                              -- close the whole session
 rex.bind("ctrl+space>z", "pane.zoom")                                        -- resize-pane -Z
 rex.bind("ctrl+space>o", "pane.focus_next")                                  -- select-pane -t :.+
 rex.bind("ctrl+space>shift+1", "pane.move_to_new_tab")                       -- ! break-pane
